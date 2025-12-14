@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #111;
+    color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(to bottom, #000, transparent);
+    z-index: 100;
+}
+
+.logo {
+    width: 120px;
+}
+
+.sign-in {
+    background: #e50914;
+    border: none;
+    padding: 8px 16px;
+    color: white;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.9)
+    ), url("assets/hero.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content {
+    animation: fadeSlide 1.2s ease-out;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero-content h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.email-box {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.email-box input {
+    padding: 12px;
+    width: 300px;
+}
+
+.email-box button {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+/* MOVIE ROW */
+.row {
+    margin-top: 40px;
+    padding: 20px;
+}
+
+.row-posters {
+    display: flex;
+    overflow-x: scroll;
+}
+
+/* .row-posters img {
+    width: 200px;
+    margin-right: 10px;
+    transition: transform 0.3s;
+}
+
+.row-posters img:hover {
+    transform: scale(1.1);
+} */
+
+.row-posters img {
+    width: 200px;
+    margin-right: 12px;
+    border-radius: 4px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.row-posters img:hover {
+    transform: scale(1.15);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+}
+
+.scroll-btn {
+    position: absolute;
+    background: rgba(0,0,0,0.6);
+    border: none;
+    color: white;
+    font-size: 28px;
+    padding: 10px;
+    cursor: pointer;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+.left { left: 10px; }
+.right { right: 10px; }
+
+.row {
+    position: relative;
+}
+
+.nav-black {
+    background-color: #000;
+    transition: background 0.4s ease;
+}
+
